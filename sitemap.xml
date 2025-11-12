@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core pages -->
+  <url>
+    <loc>https://inveztor.io/</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/product-overview</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/about-us</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/contact-us</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Who We Empower section -->
+  <url>
+    <loc>https://inveztor.io/who-we-empower/agents</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/who-we-empower/law-firms</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/who-we-empower/infrastructure-providers</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Team section -->
+  <url>
+    <loc>https://inveztor.io/team</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/katee-hunter-sharpe</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/alastair-sharpe</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/rupert-eastwood</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/lizzie-rubenfield</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/tom-parker</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/michelle-sullivan</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/team/isabella-hill</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://inveztor.io/blog</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Legal -->
+  <url>
+    <loc>https://inveztor.io/privacy-policy</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://inveztor.io/terms-of-use</loc>
+    <lastmod>2025-11-12</lastmod>
+    <priority>0.5</priority>
+  </url>
+</urlset>
